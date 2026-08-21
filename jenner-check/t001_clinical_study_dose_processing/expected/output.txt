@@ -1,0 +1,13 @@
+
+                 Site Name  Study Site  Patient     Sex       Race   Dose Date  Height  Weight  Result1  Result2  Result3  Dose Lot  Protocol Amendment  Lower Limit of Detection
+Aurora Health Associates    J           01       Female  Caucasian  01/15/1997     165      62     0.11     0.09     0.14  S0576     A
+Aurora Health Associates    J           02         Male      Asian  03/22/1997     178      80     0.08     0.07      0.1  S0576     A
+Omaha Medical Center        Q           03       Female      Black  12/05/1997     160      58     0.15     0.13     0.16  S0576     A
+Omaha Medical Center        Q           04         Male  Caucasian  01/05/1998     182      88     0.09     0.08     0.11  P1122
+Sherwin Heights Healthcare  R           05       Female      Other  01/10/1998     170      65     0.12      0.1     0.13  P1122
+Sherwin Heights Healthcare  R           06         Male  Caucasian  02/14/1998     175      79     0.07     0.06     0.09  P0526     B                   0.02
+Aurora Health Associates    J           07       Female      Asian  06/30/1998     163      60      0.1     0.09     0.12  P0526     B                   0.03
+Omaha Medical Center        Q           08         Male      Black  09/09/1998     180      85     0.06     0.05     0.08  P0526     B                   0.02
+                            Z           09       Female  Caucasian  11/11/1998     168      63     0.13     0.11     0.15  P0526     B                   0.03
+                            Z           10         Male      Other  12/25/1998     177      82     0.05     0.04     0.07  P0526     B                   0.02
+

@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_clinical_study_dose_processing",
+  "source_file": "Clinical_Study_Data_Processing_and_Analysis.sas",
+  "source_blob_sha": "f108de5d3a8d856491042d4f0e3cc52ad967feee",
+  "source_commit": "fb8c36ca93e53879fb9b811c735d39702085b9fd",
+  "notes": "Clinical dose-lot derivation script: PROC FORMAT for sex/race, reads a raw dataset, derives doselot from date ranges, prot_amend/limit from doselot+sex, site_name via SELECT, applies formats/labels. Original INFILE pointed at a shared-drive path (/home/u63743031/my_shared_file_links/...); replaced with inline DATALINES (10 rows) matching the same MISSOVER/dsd column layout, spanning all three doselot branches, both sexes, and an unmatched site code to exercise the SELECT otherwise branch. Also corrected a leading '|' typo in the file's opening banner comment (not a valid SAS comment delimiter under any engine) to '*'; no other line changed. Added a trailing PROC PRINT so the run produces a visible listing (original only built the dataset)."
+}

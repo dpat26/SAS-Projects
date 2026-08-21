@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-21T07:49:00Z",
+  "_captured_run_id": "r_3f47e392692a49c7a23dc13b650c3f5c",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: FORMAT sex defined (2 ranges).",
+    "NOTE: FORMAT race defined (4 ranges).",
+    "NOTE: Read 10 rows from DATALINES.",
+    "NOTE: PROC PRINT completed: 10 observations printed, 14 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
